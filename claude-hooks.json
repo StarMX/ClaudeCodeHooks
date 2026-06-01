@@ -1,0 +1,207 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/SessionStart",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/Stop",
+            "timeout": 60,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/StopFailure",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/UserPromptSubmit",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/PermissionRequest",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "PermissionDenied": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/PermissionDenied",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|Bash|Read|Glob|Grep",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/PreToolUse",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|Bash",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/PostToolUse",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/PostToolUseFailure",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/Notification",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "InstructionsLoaded": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/InstructionsLoaded",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "Bash|Explore|Plan",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/SubagentStart",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/SubagentStop",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ],
+    "TeammateIdle": [
+      {
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://localhost:5000/api/hooks/TeammateIdle",
+            "timeout": 30,
+            "headers": {
+              "X-Hook-Signature": "mx-star"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

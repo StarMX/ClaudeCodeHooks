@@ -1,0 +1,73 @@
+# Build output
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# .NET / ASP.NET Core
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.pdb
+*.cache
+*.dll
+*.exe
+*.app
+*.deps.json
+*.runtimeconfig.json
+
+# Test results and coverage
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+coverage-*/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.assets.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Visual Studio / VS Code local settings
+.vs/
+.vscode/.ropeproject
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+!.vscode/extensions.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and local runtime files
+logs/
+*.log
+*.pid
+*.tmp
+*.temp
+
+# Local environment and secrets
+.env
+.env.*
+*.local.json
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Claude Code local state
+.claude/settings.local.json
+.claude/worktrees/
